@@ -1,0 +1,30 @@
+{
+  "id": "whichprogram",
+  "name": "whichprogram",
+  "description": "Check the tab’s domain for an affiliate program from the tab menu. Works offline using a local catalog.",
+  "version": "1.0.3",
+  "author": "blogmojo",
+  "homepage": "https://github.com/blogmojo/whichprogram-zen",
+  "readme": "https://raw.githubusercontent.com/blogmojo/whichprogram-zen/main/README.md",
+  "createdAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "scripts": {
+    "whichprogram.uc.js": {
+      "name": "whichprogram",
+      "description": "Local affiliate program lookup in the tab context menu.",
+      "include": [
+        "chrome://browser/content/browser.xhtml"
+      ]
+    }
+  },
+  "tags": [
+    "Tab menu",
+    "Affiliate programs",
+    "Offline"
+  ],
+  "fork": [
+    "zen"
+  ],
+  "supportsUnload": true,
+  "ai": "yes"
+}
