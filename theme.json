@@ -23,7 +23,11 @@
     "Offline"
   ],
   "fork": [
-    "zen"
+    "zen",
+    "floorp",
+    "librewolf",
+    "waterfox",
+    "firefox"
   ],
   "supportsUnload": true,
   "ai": "yes"
